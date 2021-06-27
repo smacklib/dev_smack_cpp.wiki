@@ -11,11 +11,10 @@ FetchContent_Declare(
   GIT_TAG        v17.1
 )
 
-# After the following call, the CMake targets defined by smack_cpp
-# will be defined and available to the rest of the build
 FetchContent_MakeAvailable(smack_cpp)
-
 ```
+After the final call to ``FetchContent_MakeAvailable``, the CMake targets defined by ``smack_cpp`` will be available to the rest of the build
+
 
 # Smack Functionality
 
