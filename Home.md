@@ -13,6 +13,8 @@ FetchContent_Declare(
 
 FetchContent_MakeAvailable(smack_cpp)
 ```
+This dynamically downloads the version defined by ``GIT_TAG``of ``smack_cpp`` from GitHub.
+
 After the final call to ``FetchContent_MakeAvailable``, the CMake targets defined by ``smack_cpp`` will be available to the rest of the build.
 
 # Smack Functionality
