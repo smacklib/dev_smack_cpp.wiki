@@ -1,6 +1,6 @@
 # Consuming smack_cpp in your CMake project
 
-Use CMake v3.11 or better and add the following to your CMake project description:
+Use CMake version 3.11 or better and add the following to your CMake project description:
 ```
 include(FetchContent)
 
