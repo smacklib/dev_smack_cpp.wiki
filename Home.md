@@ -13,8 +13,7 @@ FetchContent_Declare(
 
 FetchContent_MakeAvailable(smack_cpp)
 ```
-After the final call to ``FetchContent_MakeAvailable``, the CMake targets defined by ``smack_cpp`` will be available to the rest of the build
-
+After the final call to ``FetchContent_MakeAvailable``, the CMake targets defined by ``smack_cpp`` will be available to the rest of the build.
 
 # Smack Functionality
 
