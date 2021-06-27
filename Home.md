@@ -28,6 +28,7 @@ The concept is to map a command line to an operation implemented in C++, hiding 
 * Parameter type conversion is performed automatically and results in an understandable error message if an error occurs.
 * The C++ primitive types are mapped out-of-the-box, custom type conversions can be easily added.
 * Error handling is based on C++ exceptions and results in end-user compatible messages.
+* A command help page is automatically generated and printed if a command is called without a parameter or with a single ``?``as a parameter.
 
 See the [source code example](https://github.com/smacklib/dev_smack_cpp/blob/master/examples/cli_hello.cpp)
 
