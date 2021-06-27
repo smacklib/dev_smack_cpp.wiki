@@ -1,4 +1,4 @@
-# Consuming smack cpp in your CMake project
+# Consuming smack_cpp in your CMake project
 
 Add the following to your CMake project description:
 
@@ -16,3 +16,12 @@ FetchContent_Declare(
 FetchContent_MakeAvailable(smack_cpp)
 
 ```
+
+# Smack Functionality
+
+## Command line parsing (cli support)
+
+See the [source code example](https://github.com/smacklib/dev_smack_cpp/blob/master/examples/cli_hello.cpp)
+
+
+
