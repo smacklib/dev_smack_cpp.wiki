@@ -1,5 +1,7 @@
 # Consuming smack cpp in your CMake project
 
+Add the following to your CMake project description:
+
 ```
 include(FetchContent)
 
@@ -12,3 +14,5 @@ FetchContent_Declare(
 # After the following call, the CMake targets defined by smack_cpp
 # will be defined and available to the rest of the build
 FetchContent_MakeAvailable(smack_cpp)
+
+```
