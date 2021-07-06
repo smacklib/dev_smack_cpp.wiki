@@ -24,7 +24,6 @@ Support for implementing a command line application, also known as CLI, is an im
 
 The concept is to map a command line to an operation implemented in C++, hiding and simplifying as much as possible the needed implementation details from the coder.  This includes:
 * Subcommands are supported and mapped to operations, either to free functions or to instance operations of an object.
-* Subcommands are selected based on the passed command line.
 * Parameter type conversion is performed automatically and results in an understandable error message if an error occurs.
 * The C++ primitive types are mapped out-of-the-box, custom type conversions can be easily added.
 * Error handling is based on C++ exceptions and results in end-user compatible messages.
