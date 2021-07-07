@@ -14,7 +14,7 @@ FetchContent_MakeAvailable(smack_cpp)
 ```
 This dynamically downloads the version defined by ``GIT_TAG``of *smack_cpp* from GitHub.
 
-After the call to ``FetchContent_MakeAvailable``, the CMake targets defined by *smack_cpp* will be available to the rest of the build. It can be used in link dependencies like shown below:
+After the call to ``FetchContent_MakeAvailable``, the CMake targets defined by *smack_cpp* will be available to the rest of the build. This can be used in link dependencies like shown below:
 
 ```
 target_link_libraries(yourTarget
