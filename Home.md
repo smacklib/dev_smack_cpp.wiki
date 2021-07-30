@@ -12,7 +12,7 @@ FetchContent_Declare(
 
 FetchContent_MakeAvailable(smack_cpp)
 ```
-This dynamically downloads the version defined by ``GIT_TAG``of *smack_cpp* from GitHub.  The value for `GIT_TAG` is in general the latest [release available from GitHub](https://github.com/smacklib/dev_smack_cpp/releases).
+This dynamically downloads the version defined by ``GIT_TAG``of *smack_cpp* from GitHub.  The value for `GIT_TAG` is in general the latest [release available from GitHub](https://github.com/smacklib/dev_smack_cpp/releases), the release page documents the necessary version.
 
 After the call to ``FetchContent_MakeAvailable``, the CMake targets defined by *smack_cpp* will be available to the rest of the build. This can be used in link dependencies like shown below:
 
