@@ -7,7 +7,7 @@ include(FetchContent)
 FetchContent_Declare(
   smack_cpp
   GIT_REPOSITORY https://github.com/smacklib/dev_smack_cpp.git
-  GIT_TAG        v17.1
+  GIT_TAG        v17.x
 )
 
 FetchContent_MakeAvailable(smack_cpp)
