@@ -1,5 +1,5 @@
-* https://github.com/smacklib/dev_smack_cpp/issues/56
 * https://github.com/smacklib/dev_smack_cpp/issues/58
-* https://github.com/smacklib/dev_smack_cpp/issues/51
+* https://github.com/smacklib/dev_smack_cpp/issues/57
+* https://github.com/smacklib/dev_smack_cpp/issues/56
 ----
 # 17.4
