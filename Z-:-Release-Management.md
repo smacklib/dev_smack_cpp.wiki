@@ -7,4 +7,4 @@
 * https://github.com/smacklib/dev_smack_cpp/issues/56
 * https://github.com/smacklib/dev_smack_cpp/issues/36
 * https://github.com/smacklib/dev_smack_cpp/issues/34
-# [17.4](https://github.com/smacklib/dev_smack_cpp/releases/edit/v17.4)
+# [17.4](https://github.com/smacklib/dev_smack_cpp/releases/tag/v17.4)
