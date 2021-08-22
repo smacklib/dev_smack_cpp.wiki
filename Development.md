@@ -19,10 +19,10 @@ By default the `install` target installs the generated artifacts into the direct
 
 * option( ENABLE_TESTS "Enable testing" OFF )
 
-Allows to switch on the tests.  For `smack_cpp` development this should be activated.
+Allows to activate building the tests.  For `smack_cpp` development this should be activated.
 
 * option( ENABLE_EXAMPLES "Enable building examples" OFF )
 
-Allows to switch on building the examples.  For `smack_cpp` development this should be activated.
+Allows to activate building the examples.  For `smack_cpp` development this should be activated.
 
 
