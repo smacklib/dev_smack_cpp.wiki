@@ -1,12 +1,23 @@
-This describes the setup for development of smack and gives some platform specific information.  This is not needed of `smack_cpp` is consumed by a project.
+This describes the setup for development of `smack_cpp`.  This information is not needed if `smack_cpp` is consumed by a project.
 
-# General
+# Project preparation for development of smack
 The common setup for development is to activate build of the tests and the examples.
 
 For each of the platforms used for the implementation of smack a dedicated configuration script exists.  These necessarily reflect biased settings for the different platforms.  If something does not work for you, adapt the script to your needs.
 
-# Mac
+## Mac
 Source the `cmakeMac.src` script to generate a Makefile-based project.  Note that due to the age of my Mac (MacBook Pro (15 inch, mid 2010)) this project uses the gcc compiler installed by `brew install gcc`.  Here is [the rest of the story](https://github.com/smacklib/dev_smack_cpp/issues/70).  On newer Macs with XCode installed remove the overrides of the C++ and C compiler.  
 
-# Windows
+## Windows
 Execute the `cmakeWindowsVc.bat` script to generate a Visual C++ project.
+
+# Cmake options
+
+* option( ENABLE_TESTS "Enable testing" OFF )
+
+Allows to switch on the tests.
+
+* option( ENABLE_EXAMPLES "Enable building examples" OFF )
+
+Allows to switch on building the examples.
+
