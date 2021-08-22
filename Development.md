@@ -13,11 +13,16 @@ Execute the `cmakeWindowsVc.bat` script to generate a Visual C++ project.
 
 # Cmake options
 
+* set( CMAKE_INSTALL_PREFIX "./dist" CACHE STRING "Default." )
+
+By default the `install` target installs the generated artifacts into the directory `dist` in the build directory.
+
 * option( ENABLE_TESTS "Enable testing" OFF )
 
-Allows to switch on the tests.
+Allows to switch on the tests.  For `smack_cpp` development this should be activated.
 
 * option( ENABLE_EXAMPLES "Enable building examples" OFF )
 
-Allows to switch on building the examples.
+Allows to switch on building the examples.  For `smack_cpp` development this should be activated.
+
 
