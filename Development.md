@@ -15,7 +15,7 @@ Execute the `cmakeWindowsVc.bat` script to generate a Visual C++ project.
 
 * set( CMAKE_INSTALL_PREFIX "./dist" CACHE STRING "Default." )
 
-By default the `install` target installs the generated artifacts into the directory `dist` in the build directory.
+By default the `install` target installs the generated artifacts into the directory `dist` in the build directory.  This is only required in advanced build integration scenarios where the recommended way to consume `smack_cpp` cannot be used. In a standard consumer setup this target is not required.
 
 * option( ENABLE_TESTS "Enable testing" OFF )
 
