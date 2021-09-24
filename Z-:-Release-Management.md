@@ -1,5 +1,10 @@
 # 17.7
-
+* https://github.com/smacklib/dev_smack_cpp/issues/85
+* https://github.com/smacklib/dev_smack_cpp/issues/84
+* https://github.com/smacklib/dev_smack_cpp/issues/81
+* https://github.com/smacklib/dev_smack_cpp/issues/79
+* https://github.com/smacklib/dev_smack_cpp/issues/75
+* https://github.com/smacklib/dev_smack_cpp/issues/72
 # [17.6](https://github.com/smacklib/dev_smack_cpp/releases/tag/v17.6)
 * https://github.com/smacklib/dev_smack_cpp/issues/73
 # [17.5](https://github.com/smacklib/dev_smack_cpp/releases/tag/v17.5)
