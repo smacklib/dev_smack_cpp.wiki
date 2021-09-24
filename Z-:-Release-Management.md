@@ -1,5 +1,5 @@
 # 17.7
-* https://github.com/smacklib/dev_smack_cpp/issues/85
+* https://github.com/smacklib/dev_smack_cpp/issues/85 #85 Trim property key
 * https://github.com/smacklib/dev_smack_cpp/issues/84
 * https://github.com/smacklib/dev_smack_cpp/issues/81
 * https://github.com/smacklib/dev_smack_cpp/issues/79
