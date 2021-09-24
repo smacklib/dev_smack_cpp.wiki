@@ -1,3 +1,5 @@
+# 17.7
+
 # [17.6](https://github.com/smacklib/dev_smack_cpp/releases/tag/v17.6)
 * https://github.com/smacklib/dev_smack_cpp/issues/73
 # [17.5](https://github.com/smacklib/dev_smack_cpp/releases/tag/v17.5)
