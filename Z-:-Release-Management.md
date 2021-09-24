@@ -1,7 +1,7 @@
 # 17.7
 * [Rework examples #84](https://github.com/smacklib/dev_smack_cpp/issues/84) [#81](https://github.com/smacklib/dev_smack_cpp/issues/81)
 * [Add util::PropertyFile #79](https://github.com/smacklib/dev_smack_cpp/issues/79) [#85](https://github.com/smacklib/dev_smack_cpp/issues/85)
-* https://github.com/smacklib/dev_smack_cpp/issues/75
+* [Research: Integer conversion operation #75](https://github.com/smacklib/dev_smack_cpp/issues/75)
 * https://github.com/smacklib/dev_smack_cpp/issues/72
 # [17.6](https://github.com/smacklib/dev_smack_cpp/releases/tag/v17.6)
 * https://github.com/smacklib/dev_smack_cpp/issues/73
