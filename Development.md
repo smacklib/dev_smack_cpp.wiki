@@ -25,4 +25,8 @@ Allows to activate building the tests.  For `smack_cpp` development this should 
 
 Allows to activate building the examples.  For `smack_cpp` development this should be activated.
 
+# General setup
+
+* Source file encoding is `utf-8`.
+
 
