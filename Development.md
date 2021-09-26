@@ -1,7 +1,7 @@
 This describes the setup for development of `smack_cpp`.  This information is not needed if `smack_cpp` is consumed by a project.
 
 # Project preparation for development of smack
-The common setup for development is to activate build of the tests and the examples.
+The common setup for development is to activate the build of the tests and the examples.
 
 For each of the platforms used for the implementation of smack a dedicated configuration script exists.  These necessarily reflect biased settings for the different platforms.  If something does not work for you, adapt the script to your needs.
 
