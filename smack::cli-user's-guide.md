@@ -9,11 +9,11 @@ The concept is to map a command line to an operation implemented in C++, hiding 
 * A command help page is automatically printed if a command is called without a parameter or with a single ``?``as a parameter.
 
 # Technical
-smack::cli's basic concept is to make functions implemented in
-// C++ callable from the command line as commands with minimial
-// efforts for the coder.  That is, parameter conversion is
-// handled automatically and a nice help page is printed if
-// the cli is executed without any arguments.
+`smack::cli`'s basic concept is to make functions implemented in
+C++ callable from the command line as commands with minimial
+efforts for the coder.  That is, parameter conversion is
+handled automatically and a nice help page is printed if
+the cli is executed without any arguments.
 
 # Example
 See the [source code example](https://github.com/smacklib/dev_smack_cpp/blob/master/examples/cli_hello.cpp)
