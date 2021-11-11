@@ -1,4 +1,5 @@
 # 17.7
+* [Update googletest](https://github.com/smacklib/dev_smack_cpp/issues/79)
 * [Rework examples #84](https://github.com/smacklib/dev_smack_cpp/issues/84) [#81](https://github.com/smacklib/dev_smack_cpp/issues/81)
 * [Add util::PropertyFile #79](https://github.com/smacklib/dev_smack_cpp/issues/79) [#85](https://github.com/smacklib/dev_smack_cpp/issues/85)
 * [Research: Integer conversion operation #75](https://github.com/smacklib/dev_smack_cpp/issues/75)
