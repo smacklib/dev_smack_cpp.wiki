@@ -6,7 +6,7 @@ The concept is to map a command line to an operation implemented in C++, hiding 
 * Parameter type conversion is performed automatically and results in an understandable error message if an error occurs.
 * The C++ primitive types are mapped out-of-the-box, custom type conversions can be easily added.
 * Error handling is based on C++ exceptions and results in end-user compatible messages.
-* A command help page is automatically printed if a command is called without a parameter or with a single ``?``as a parameter.
+* A command help page is automatically printed if a command is called without a parameter or with a single ``--help``as a parameter.
 
 # Technical
 `smack::cli`'s basic concept is to make functions implemented in
