@@ -1,5 +1,5 @@
 # Compiler requirements
-* If gcc is used with smack::cpp make sure that the version of gcc is 11.2.0.  Version 9.3.0 does not support [`std::from_char`](https://en.cppreference.com/w/cpp/utility/from_chars) for floating point types, a feature that smack::cpp uses ([See...](https://github.com/smacklib/dev_smack_cpp/issues/98)).
+* If gcc is used with smack::cpp make sure that the version of gcc is at least 11.1.0.  Version 9.3.0 does not support [`std::from_char`](https://en.cppreference.com/w/cpp/utility/from_chars) for floating point types, a feature that smack::cpp uses ([See...](https://github.com/smacklib/dev_smack_cpp/issues/98)).
 
 # Consuming smack_cpp in your CMake project
 
