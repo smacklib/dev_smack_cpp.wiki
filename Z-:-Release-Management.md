@@ -1,6 +1,10 @@
 # 17.8
 * [Support --help #59](https://github.com/smacklib/dev_smack_cpp/issues/59)
 * [Update googletest #94](https://github.com/smacklib/dev_smack_cpp/issues/94)
+* 119-refactor-smack-namespace
+* 117-offer-version-information
+* 112-add-scheduler
+
 # [17.7](https://github.com/smacklib/dev_smack_cpp/releases/tag/v17.7)
 * [Rework examples #84](https://github.com/smacklib/dev_smack_cpp/issues/84) [#81](https://github.com/smacklib/dev_smack_cpp/issues/81)
 * [Add util::PropertyFile #79](https://github.com/smacklib/dev_smack_cpp/issues/79) [#85](https://github.com/smacklib/dev_smack_cpp/issues/85)
