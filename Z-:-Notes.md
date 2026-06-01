@@ -1,0 +1,1 @@
+Examples in https://github.com/smacklib/dev_smack_examples
