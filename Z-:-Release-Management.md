@@ -4,7 +4,7 @@
 * 119-refactor-smack-namespace
 * 117-offer-version-information
 * 112-add-scheduler
-* #127 Resource bundles.
+* [#127](https://github.com/smacklib/dev_smack_cpp/issues/127) Resource bundles.
 
 # [17.7](https://github.com/smacklib/dev_smack_cpp/releases/tag/v17.7)
 * [Rework examples #84](https://github.com/smacklib/dev_smack_cpp/issues/84) [#81](https://github.com/smacklib/dev_smack_cpp/issues/81)
