@@ -1,10 +1,11 @@
 # 17.8
 * [#59](https://github.com/smacklib/dev_smack_cpp/issues/59) Support --help in cli
-* [#127](https://github.com/smacklib/dev_smack_cpp/issues/127) Resource Bundles
+* [#79](https://github.com/smacklib/dev_smack_cpp/issues/79) Localisation with Resource bundles.
 * [#94](https://github.com/smacklib/dev_smack_cpp/issues/94) Update googletest
-* [#119](https://github.com/smacklib/dev_smack_cpp/issues/119) Refactor-smack-namespace
 * [#117](https://github.com/smacklib/dev_smack_cpp/issues/117) Offer version information
+* [#119](https://github.com/smacklib/dev_smack_cpp/issues/119) Refactor-smack-namespace
 * [#112](https://github.com/smacklib/dev_smack_cpp/issues/112) Add scheduler for lambdas
+* [#109](https://github.com/smacklib/dev_smack_cpp/issues/109) Add threadpool
 * [#127](https://github.com/smacklib/dev_smack_cpp/issues/127) Resource bundles.
 
 # [17.7](https://github.com/smacklib/dev_smack_cpp/releases/tag/v17.7)
