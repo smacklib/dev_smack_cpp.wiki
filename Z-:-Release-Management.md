@@ -1,9 +1,10 @@
 # 17.8
-* [Support --help #59](https://github.com/smacklib/dev_smack_cpp/issues/59)
-* [Update googletest #94](https://github.com/smacklib/dev_smack_cpp/issues/94)
-* 119-refactor-smack-namespace
-* 117-offer-version-information
-* 112-add-scheduler
+* [#59](https://github.com/smacklib/dev_smack_cpp/issues/59) Support --help in cli
+* [#127](https://github.com/smacklib/dev_smack_cpp/issues/127) Resource Bundles
+* [#94](https://github.com/smacklib/dev_smack_cpp/issues/94) Update googletest
+* [#119](https://github.com/smacklib/dev_smack_cpp/issues/119) Refactor-smack-namespace
+* [#117](https://github.com/smacklib/dev_smack_cpp/issues/117) Offer version information
+* [#112](https://github.com/smacklib/dev_smack_cpp/issues/112) Add scheduler for lambdas
 * [#127](https://github.com/smacklib/dev_smack_cpp/issues/127) Resource bundles.
 
 # [17.7](https://github.com/smacklib/dev_smack_cpp/releases/tag/v17.7)
