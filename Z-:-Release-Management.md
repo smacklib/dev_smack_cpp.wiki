@@ -1,6 +1,6 @@
 # 17.8
 * [#59](https://github.com/smacklib/dev_smack_cpp/issues/59) Support --help in cli
-* [#79](https://github.com/smacklib/dev_smack_cpp/issues/79) Localisation with Resource bundles.
+* [#79](https://github.com/smacklib/dev_smack_cpp/issues/79) Property files
 * [#94](https://github.com/smacklib/dev_smack_cpp/issues/94) Update googletest
 * [#117](https://github.com/smacklib/dev_smack_cpp/issues/117) Offer version information
 * [#119](https://github.com/smacklib/dev_smack_cpp/issues/119) Refactor-smack-namespace
