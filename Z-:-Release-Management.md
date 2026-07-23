@@ -6,7 +6,7 @@
 * [#119](https://github.com/smacklib/dev_smack_cpp/issues/119) Refactor-smack-namespace
 * [#112](https://github.com/smacklib/dev_smack_cpp/issues/112) Add scheduler for lambdas
 * [#109](https://github.com/smacklib/dev_smack_cpp/issues/109) Add threadpool
-* [#127](https://github.com/smacklib/dev_smack_cpp/issues/127) Resource bundles.
+* [#127](https://github.com/smacklib/dev_smack_cpp/issues/127) Resource bundles and localization
 
 # [17.7](https://github.com/smacklib/dev_smack_cpp/releases/tag/v17.7)
 * [Rework examples #84](https://github.com/smacklib/dev_smack_cpp/issues/84) [#81](https://github.com/smacklib/dev_smack_cpp/issues/81)
