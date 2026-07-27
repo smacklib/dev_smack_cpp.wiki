@@ -1,5 +1,5 @@
 # 17.8.1
-* [#133]((https://github.com/smacklib/dev_smack_cpp/issues/133) Fixes client build failure with FetchContent
+* [#133](https://github.com/smacklib/dev_smack_cpp/issues/133) Fixes client build failure with FetchContent
 
 # 17.8
 * [#59](https://github.com/smacklib/dev_smack_cpp/issues/59) Support --help in cli
